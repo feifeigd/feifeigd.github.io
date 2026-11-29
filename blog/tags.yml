@@ -605,3 +605,8 @@ search:
   label: Search
   permalink: /search
   description: 搜索引擎与检索系统：索引结构、分片与排序
+
+semantic-cache:
+  label: Semantic Cache
+  permalink: /semantic-cache
+  description: 语义缓存：embedding 近邻匹配、阈值标定与错答成本的工程账
