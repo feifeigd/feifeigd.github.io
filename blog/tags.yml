@@ -610,3 +610,8 @@ semantic-cache:
   label: Semantic Cache
   permalink: /semantic-cache
   description: 语义缓存：embedding 近邻匹配、阈值标定与错答成本的工程账
+
+geo:
+  label: Geo & Location
+  permalink: /geo
+  description: 地理索引与位置服务：GeoHash 精度、分片边界、供需空间匹配与 ETA
