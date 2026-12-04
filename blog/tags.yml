@@ -615,3 +615,8 @@ geo:
   label: Geo & Location
   permalink: /geo
   description: 地理索引与位置服务：GeoHash 精度、分片边界、供需空间匹配与 ETA
+
+routing:
+  label: Routing
+  permalink: /routing
+  description: 模型路由：级联升级阈值、成本敏感决策、延迟分位与缓存亲和
