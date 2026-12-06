@@ -625,3 +625,13 @@ leaderboard:
   label: Leaderboard
   permalink: /leaderboard
   description: 实时排行榜：Redis ZSET 内存与吞吐、名次维护、分片合并、时间窗与并列精度
+
+graph-rag:
+  label: Graph RAG
+  permalink: /graph-rag
+  description: Graph RAG：实体图构建、邻域扩张预算、PPR 截断与社区摘要成本
+
+knowledge-graph:
+  label: Knowledge Graph
+  permalink: /knowledge-graph
+  description: 知识图谱：度分布、实体消歧、社区检测与图上的检索代价
