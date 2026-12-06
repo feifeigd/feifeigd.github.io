@@ -620,3 +620,8 @@ routing:
   label: Routing
   permalink: /routing
   description: 模型路由：级联升级阈值、成本敏感决策、延迟分位与缓存亲和
+
+leaderboard:
+  label: Leaderboard
+  permalink: /leaderboard
+  description: 实时排行榜：Redis ZSET 内存与吞吐、名次维护、分片合并、时间窗与并列精度
